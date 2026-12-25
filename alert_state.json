@@ -1,8 +1,8 @@
 {
   "BTC-4H": {
-    "since": 1798185599999,
-    "since_time": "2026-12-25 15:59",
-    "last_run": "2026-12-25 16:00:00",
+    "since": 1798199999999,
+    "since_time": "2026-12-25 19:59",
+    "last_run": "2026-12-25 23:38:16",
     "last_events": 0,
     "last_status": [
       {
@@ -10,19 +10,19 @@
         "interval": "4h",
         "market": "spot",
         "source": "binance.vision",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 49845.5,
-        "dif": 879.83837334,
-        "dea": 610.69358954,
-        "hist": 538.28956759,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 50343.18,
+        "dif": 972.80128579,
+        "dea": 683.00638349,
+        "hist": 579.58980459,
         "above_zero": true,
         "above_dea": true,
-        "price": 49845.5,
-        "live_dif": 879.83837334,
-        "live_dea": 610.69358954,
-        "adx": 35.37,
-        "rsi": 66.88,
-        "atr": 1021.1653535
+        "price": 49339.56,
+        "live_dif": 955.02106289,
+        "live_dea": 737.40931937,
+        "adx": 37.34,
+        "rsi": 69.04,
+        "atr": 1027.79282825
       }
     ],
     "price": {
@@ -31,29 +31,29 @@
     "failed": []
   },
   "BTC-15M": {
-    "since": 1798185599999,
-    "since_time": "2026-12-25 15:59",
-    "last_run": "2026-12-25 16:00:04",
-    "last_events": 6,
+    "since": 1798212599999,
+    "since_time": "2026-12-25 23:29",
+    "last_run": "2026-12-25 23:38:20",
+    "last_events": 4,
     "last_status": [
       {
         "symbol": "BTCUSDT",
         "interval": "15m",
         "market": "spot",
         "source": "binance.vision",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 49836.98,
-        "dif": 120.04904149,
-        "dea": 126.92472536,
-        "hist": -13.75136774,
-        "above_zero": true,
+        "bar_time": "2026-12-25 23:29",
+        "bar_close": 49294.33,
+        "dif": -158.87001739,
+        "dea": -52.69020228,
+        "hist": -212.35963022,
+        "above_zero": false,
         "above_dea": false,
-        "price": 49842.6,
-        "live_dif": 127.57480879,
-        "live_dea": 127.05474204,
-        "adx": 29.98,
-        "rsi": 61.73,
-        "atr": 235.55704334
+        "price": 49339.56,
+        "live_dif": -171.10427851,
+        "live_dea": -76.37301752,
+        "adx": 33.11,
+        "rsi": 34.39,
+        "atr": 251.39080967
       }
     ],
     "price": {
@@ -62,9 +62,9 @@
     "failed": []
   },
   "ALT-4H-零轴下金叉": {
-    "since": 1798185599999,
-    "since_time": "2026-12-25 15:59",
-    "last_run": "2026-12-25 16:00:12",
+    "since": 1798199999999,
+    "since_time": "2026-12-25 19:59",
+    "last_run": "2026-12-25 23:38:26",
     "last_events": 0,
     "last_status": [
       {
@@ -72,133 +72,133 @@
         "interval": "4h",
         "market": "spot",
         "source": "binance.vision",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 96.1,
-        "dif": 0.61734111,
-        "dea": 0.16237078,
-        "hist": 0.90994067,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 99.09,
+        "dif": 1.0022487,
+        "dea": 0.33034636,
+        "hist": 1.34380467,
         "above_zero": true,
         "above_dea": true,
-        "price": 96.1,
-        "live_dif": 0.76373018,
-        "live_dea": 0.28264266,
-        "adx": 19.85,
-        "rsi": 59.41,
-        "atr": 2.23989567
+        "price": 94.5,
+        "live_dif": 0.92623898,
+        "live_dea": 0.44952489,
+        "adx": 21.19,
+        "rsi": 65.73,
+        "atr": 2.32418883
       },
       {
         "symbol": "UNIUSDT",
         "interval": "4h",
         "market": "spot",
         "source": "binance.vision",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 4.541,
-        "dif": 0.05665583,
-        "dea": 0.03964513,
-        "hist": 0.03402142,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 4.554,
+        "dif": 0.06229018,
+        "dea": 0.04417414,
+        "hist": 0.03623209,
         "above_zero": true,
         "above_dea": true,
-        "price": 4.542,
-        "live_dif": 0.06133292,
-        "live_dea": 0.04398268,
-        "adx": 33.6,
-        "rsi": 62.44,
-        "atr": 0.1123358
+        "price": 4.433,
+        "live_dif": 0.05634228,
+        "live_dea": 0.04660777,
+        "adx": 34.33,
+        "rsi": 63.14,
+        "atr": 0.1115261
       },
       {
         "symbol": "ARBUSDT",
         "interval": "4h",
         "market": "spot",
         "source": "binance.vision",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 0.1089,
-        "dif": 0.0007638,
-        "dea": 0.00047669,
-        "hist": 0.00057422,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 0.1102,
+        "dif": 0.00089717,
+        "dea": 0.00056079,
+        "hist": 0.00067277,
         "above_zero": true,
         "above_dea": true,
-        "price": 0.1088,
-        "live_dif": 0.00078549,
-        "live_dea": 0.00053845,
-        "adx": 22.72,
-        "rsi": 54.11,
-        "atr": 0.00337513
+        "price": 0.1061,
+        "live_dif": 0.00066437,
+        "live_dea": 0.00058151,
+        "adx": 22.73,
+        "rsi": 56.58,
+        "atr": 0.00340548
       },
       {
         "symbol": "NEARUSDT",
         "interval": "4h",
         "market": "spot",
         "source": "binance.vision",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 2.276,
-        "dif": -0.00155999,
-        "dea": -0.01705656,
-        "hist": 0.03099314,
-        "above_zero": false,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 2.274,
+        "dif": 0.00198314,
+        "dea": -0.01324862,
+        "hist": 0.03046351,
+        "above_zero": true,
         "above_dea": true,
-        "price": 2.277,
-        "live_dif": 0.00222245,
-        "live_dea": -0.01320076,
-        "adx": 13.04,
-        "rsi": 54.78,
-        "atr": 0.06741403
+        "price": 2.217,
+        "live_dif": 0.00018948,
+        "live_dea": -0.010561,
+        "adx": 12.77,
+        "rsi": 54.53,
+        "atr": 0.06559875
       },
       {
         "symbol": "ENAUSDT",
         "interval": "4h",
         "market": "spot",
         "source": "binance.vision",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 0.1322,
-        "dif": 0.00323168,
-        "dea": 0.00247364,
-        "hist": 0.00151608,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 0.1339,
+        "dif": 0.0034052,
+        "dea": 0.00265995,
+        "hist": 0.00149051,
         "above_zero": true,
         "above_dea": true,
-        "price": 0.1323,
-        "live_dif": 0.00327757,
-        "live_dea": 0.00263442,
-        "adx": 39.5,
-        "rsi": 60.71,
-        "atr": 0.00481773
+        "price": 0.1277,
+        "live_dif": 0.00300776,
+        "live_dea": 0.00272951,
+        "adx": 40.1,
+        "rsi": 62.68,
+        "atr": 0.00464503
       },
       {
         "symbol": "EIGENUSDT",
         "interval": "4h",
         "market": "spot",
         "source": "binance.vision",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 0.0719,
-        "dif": -0.00085555,
-        "dea": -0.00075749,
-        "hist": -0.00019612,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 0.0717,
+        "dif": -0.00083452,
+        "dea": -0.0007729,
+        "hist": -0.00012324,
         "above_zero": false,
         "above_dea": false,
-        "price": 0.0719,
-        "live_dif": -0.00081856,
-        "live_dea": -0.00076971,
-        "adx": 16.57,
-        "rsi": 45.7,
-        "atr": 0.00239227
+        "price": 0.0702,
+        "live_dif": -0.00092818,
+        "live_dea": -0.00080395,
+        "adx": 16.44,
+        "rsi": 45.07,
+        "atr": 0.0023071
       },
       {
         "symbol": "ONDOUSDT",
         "interval": "4h",
         "market": "spot",
         "source": "binance.vision",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 0.1639,
-        "dif": -0.00505495,
-        "dea": -0.00746,
-        "hist": 0.00481008,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 0.1628,
+        "dif": -0.00471787,
+        "dea": -0.00691157,
+        "hist": 0.0043874,
         "above_zero": false,
         "above_dea": true,
-        "price": 0.1639,
-        "live_dif": -0.00463012,
-        "live_dea": -0.00689402,
-        "adx": 37.64,
-        "rsi": 44.07,
-        "atr": 0.00657993
+        "price": 0.1576,
+        "live_dif": -0.00481482,
+        "live_dea": -0.00649222,
+        "adx": 36.78,
+        "rsi": 42.93,
+        "atr": 0.0063385
       }
     ],
     "price": {
@@ -213,9 +213,9 @@
     "failed": []
   },
   "合约-4H-金叉死叉": {
-    "since": 1798185599999,
-    "since_time": "2026-12-25 15:59",
-    "last_run": "2026-12-25 16:00:14",
+    "since": 1798199999999,
+    "since_time": "2026-12-25 19:59",
+    "last_run": "2026-12-25 23:38:29",
     "last_events": 0,
     "last_status": [
       {
@@ -223,76 +223,76 @@
         "interval": "4h",
         "market": "futures",
         "source": "gate.futures",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 1.374,
-        "dif": 0.02662025,
-        "dea": 0.01314777,
-        "hist": 0.02694496,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 1.359,
+        "dif": 0.03092178,
+        "dea": 0.01670257,
+        "hist": 0.02843843,
         "above_zero": true,
         "above_dea": true,
-        "price": 1.3741,
-        "live_dif": 0.03212634,
-        "live_dea": 0.01694348,
-        "adx": 36.26,
-        "rsi": 71.51,
-        "atr": 0.03486597
+        "price": 1.3434,
+        "live_dif": 0.0326951,
+        "live_dea": 0.01990108,
+        "adx": 37.75,
+        "rsi": 67.9,
+        "atr": 0.03424697
       },
       {
         "symbol": "STRKUSDT",
         "interval": "4h",
         "market": "futures",
         "source": "gate.futures",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 0.06461,
-        "dif": 0.00426285,
-        "dea": 0.00336403,
-        "hist": 0.00179764,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 0.06299,
+        "dif": 0.0041482,
+        "dea": 0.00352086,
+        "hist": 0.00125468,
         "above_zero": true,
         "above_dea": true,
-        "price": 0.06454,
-        "live_dif": 0.00427185,
-        "live_dea": 0.00354559,
-        "adx": 41.61,
-        "rsi": 67.56,
-        "atr": 0.0035792
+        "price": 0.06155,
+        "live_dif": 0.00389623,
+        "live_dea": 0.00359594,
+        "adx": 42.19,
+        "rsi": 63.39,
+        "atr": 0.00351426
       },
       {
         "symbol": "DASHUSDT",
         "interval": "4h",
         "market": "futures",
         "source": "gate.futures",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 30.63,
-        "dif": 0.46780555,
-        "dea": 0.29483227,
-        "hist": 0.34594655,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 30.86,
+        "dif": 0.53430732,
+        "dea": 0.34272728,
+        "hist": 0.38316007,
         "above_zero": true,
         "above_dea": true,
-        "price": 30.63,
-        "live_dif": 0.51595974,
-        "live_dea": 0.33905777,
-        "adx": 31.54,
-        "rsi": 64.7,
-        "atr": 0.74500801
+        "price": 30.13,
+        "live_dif": 0.52208725,
+        "live_dea": 0.37859928,
+        "adx": 33.32,
+        "rsi": 66.2,
+        "atr": 0.75893601
       },
       {
         "symbol": "CRVUSDT",
         "interval": "4h",
         "market": "futures",
         "source": "gate.futures",
-        "bar_time": "2026-12-25 15:59",
-        "bar_close": 0.1357,
-        "dif": 0.00113997,
-        "dea": 0.00076972,
-        "hist": 0.00074051,
+        "bar_time": "2026-12-25 19:59",
+        "bar_close": 0.1388,
+        "dif": 0.00145531,
+        "dea": 0.00090684,
+        "hist": 0.00109695,
         "above_zero": true,
         "above_dea": true,
-        "price": 0.1357,
-        "live_dif": 0.00120802,
-        "live_dea": 0.00085738,
-        "adx": 29.09,
-        "rsi": 56.86,
-        "atr": 0.00344891
+        "price": 0.1382,
+        "live_dif": 0.00163792,
+        "live_dea": 0.00105305,
+        "adx": 30.57,
+        "rsi": 62.05,
+        "atr": 0.00353113
       }
     ],
     "price": {
@@ -306,7 +306,7 @@
   "合约-1D-金叉死叉": {
     "since": 1798156799999,
     "since_time": "2026-12-25 07:59",
-    "last_run": "2026-12-25 16:00:16",
+    "last_run": "2026-12-25 23:38:32",
     "last_events": 0,
     "last_status": [
       {
@@ -321,9 +321,9 @@
         "hist": 0.05181339,
         "above_zero": false,
         "above_dea": true,
-        "price": 1.3741,
-        "live_dif": -0.0027789,
-        "live_dea": -0.03424717,
+        "price": 1.3434,
+        "live_dif": -0.0052279,
+        "live_dea": -0.03473697,
         "adx": 16.95,
         "rsi": 54.0,
         "atr": 0.09177447
@@ -340,9 +340,9 @@
         "hist": 0.00407688,
         "above_zero": true,
         "above_dea": true,
-        "price": 0.06454,
-        "live_dif": 0.00565204,
-        "live_dea": 0.00342629,
+        "price": 0.06156,
+        "live_dif": 0.00541432,
+        "live_dea": 0.00337875,
         "adx": 37.45,
         "rsi": 67.78,
         "atr": 0.00833384
@@ -359,9 +359,9 @@
         "hist": 1.3462265,
         "above_zero": false,
         "above_dea": true,
-        "price": 30.63,
-        "live_dif": -1.22730249,
-        "live_dea": -1.95894103,
+        "price": 30.13,
+        "live_dif": -1.26718853,
+        "live_dea": -1.96691824,
         "adx": 41.99,
         "rsi": 47.72,
         "atr": 2.13764793
@@ -378,9 +378,9 @@
         "hist": 0.00942729,
         "above_zero": false,
         "above_dea": true,
-        "price": 0.1357,
-        "live_dif": -0.01040025,
-        "live_dea": -0.0150625,
+        "price": 0.1382,
+        "live_dif": -0.01020082,
+        "live_dea": -0.01502261,
         "adx": 46.35,
         "rsi": 41.08,
         "atr": 0.01078157
@@ -395,9 +395,9 @@
     "failed": []
   },
   "共振-15M-1H-4H-零轴反转": {
-    "since": 1798185599999,
-    "since_time": "2026-12-25 15:59",
-    "last_run": "2026-12-25 16:00:33",
+    "since": 1798212599999,
+    "since_time": "2026-12-25 23:29",
+    "last_run": "2026-12-25 23:38:56",
     "last_events": 0,
     "last_status": [
       {
@@ -411,20 +411,20 @@
         "market": "spot",
         "resonance": false,
         "hits": {
-          "15m": {
+          "15m": null,
+          "1h": {
             "kind": "resoAboveDeath",
-            "time": "2026-12-25 15:29",
-            "dif": 125.42705657,
-            "dea": 133.48718889,
-            "hist": -16.12026462,
-            "adx": 31.07,
-            "rsi": 49.87
+            "time": "2026-12-25 21:59",
+            "dif": 503.90884906,
+            "dea": 517.81314604,
+            "hist": -27.80859396,
+            "adx": 40.6,
+            "rsi": 58.16
           },
-          "1h": null,
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 49845.5
+        "bar_time": "2026-12-25 23:29",
+        "price": 50343.18
       },
       {
         "symbol": "AAVEUSDT",
@@ -441,8 +441,8 @@
           "1h": null,
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 96.1
+        "bar_time": "2026-12-25 23:29",
+        "price": 99.09
       },
       {
         "symbol": "UNIUSDT",
@@ -456,11 +456,19 @@
         "resonance": false,
         "hits": {
           "15m": null,
-          "1h": null,
+          "1h": {
+            "kind": "resoAboveDeath",
+            "time": "2026-12-25 21:59",
+            "dif": 0.03035207,
+            "dea": 0.03204471,
+            "hist": -0.00338529,
+            "adx": 31.81,
+            "rsi": 50.82
+          },
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 4.541
+        "bar_time": "2026-12-25 23:29",
+        "price": 4.554
       },
       {
         "symbol": "ARBUSDT",
@@ -474,11 +482,19 @@
         "resonance": false,
         "hits": {
           "15m": null,
-          "1h": null,
+          "1h": {
+            "kind": "resoAboveDeath",
+            "time": "2026-12-25 22:59",
+            "dif": 0.0001593,
+            "dea": 0.00027859,
+            "hist": -0.00023856,
+            "adx": 19.06,
+            "rsi": 42.16
+          },
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 0.1089
+        "bar_time": "2026-12-25 23:29",
+        "price": 0.1102
       },
       {
         "symbol": "NEARUSDT",
@@ -492,11 +508,19 @@
         "resonance": false,
         "hits": {
           "15m": null,
-          "1h": null,
+          "1h": {
+            "kind": "resoAboveDeath",
+            "time": "2026-12-25 21:59",
+            "dif": 0.01195118,
+            "dea": 0.01381033,
+            "hist": -0.00371831,
+            "adx": 14.6,
+            "rsi": 48.28
+          },
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 2.276
+        "bar_time": "2026-12-25 23:29",
+        "price": 2.274
       },
       {
         "symbol": "ENAUSDT",
@@ -513,8 +537,8 @@
           "1h": null,
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 0.1322
+        "bar_time": "2026-12-25 23:29",
+        "price": 0.1339
       },
       {
         "symbol": "EIGENUSDT",
@@ -527,20 +551,12 @@
         "market": "spot",
         "resonance": false,
         "hits": {
-          "15m": {
-            "kind": "resoAboveDeath",
-            "time": "2026-12-25 15:29",
-            "dif": 0.0001196,
-            "dea": 0.00014517,
-            "hist": -5.114e-05,
-            "adx": 21.27,
-            "rsi": 46.24
-          },
+          "15m": null,
           "1h": null,
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 0.0719
+        "bar_time": "2026-12-25 23:29",
+        "price": 0.0717
       },
       {
         "symbol": "ONDOUSDT",
@@ -557,8 +573,8 @@
           "1h": null,
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 0.1639
+        "bar_time": "2026-12-25 23:29",
+        "price": 0.1628
       },
       {
         "symbol": "RAYSOLUSDT",
@@ -571,12 +587,28 @@
         "market": "spot",
         "resonance": false,
         "hits": {
-          "15m": null,
-          "1h": null,
+          "15m": {
+            "kind": "resoAboveDeath",
+            "time": "2026-12-25 23:29",
+            "dif": 0.00094985,
+            "dea": 0.0010762,
+            "hist": -0.00025271,
+            "adx": 21.02,
+            "rsi": 47.32
+          },
+          "1h": {
+            "kind": "resoAboveDeath",
+            "time": "2026-12-25 21:59",
+            "dif": 0.02467028,
+            "dea": 0.02469105,
+            "hist": -4.155e-05,
+            "adx": 41.31,
+            "rsi": 60.83
+          },
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 1.3775
+        "bar_time": "2026-12-25 23:29",
+        "price": 1.3627
       },
       {
         "symbol": "STRKUSDT",
@@ -593,8 +625,8 @@
           "1h": null,
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 0.0647
+        "bar_time": "2026-12-25 23:29",
+        "price": 0.06304
       },
       {
         "symbol": "DASHUSDT",
@@ -608,11 +640,19 @@
         "resonance": false,
         "hits": {
           "15m": null,
-          "1h": null,
+          "1h": {
+            "kind": "resoAboveDeath",
+            "time": "2026-12-25 22:59",
+            "dif": 0.31864762,
+            "dea": 0.36605659,
+            "hist": -0.09481793,
+            "adx": 37.68,
+            "rsi": 49.43
+          },
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 30.62
+        "bar_time": "2026-12-25 23:29",
+        "price": 30.82
       },
       {
         "symbol": "CRVUSDT",
@@ -629,8 +669,8 @@
           "1h": null,
           "4h": null
         },
-        "bar_time": "2026-12-25 15:59",
-        "price": 0.1358
+        "bar_time": "2026-12-25 23:29",
+        "price": 0.1391
       }
     ],
     "sigs": {
